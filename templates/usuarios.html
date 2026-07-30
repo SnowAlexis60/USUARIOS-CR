@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuarios</title>
+</head>
+<body>
+    <h1>Usuarios</h1>
+    <a href="/formulario">Nuevo Usuario</a>
+    <table>
+        <thead>
+            <tr>
+                <th>
+                    Id
+                </th>
+                <th>
+                    Nombre Completo
+                </th>
+                <th>
+                    Email
+                </th>
+                <th>
+                    Apellido
+                </th>
+                <th>created_at
+                    
+                </th>
+            </tr>
+
+        
+        </thead>
+        <tbody>
+            {% for elemento in todos_los_usuario %}
+            <tr>
+                <td>{{elemento.id}}</td>
+                <td>{{elemento.nombre}}</td>
+                <td>{{elemento.apellido}}</td>
+                <td>{{elemento.email}}</td>
+                <td>{{elemento.created_at}}</td>
+                <td>{{elemento.updated_at}}</td>
+            </tr>
+            {% endfor %}
+
+        </tbody>
+    </table>
+</body>
+</html>
